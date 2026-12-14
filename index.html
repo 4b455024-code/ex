@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<body xclass="w3-container">
+<style>
+/* 整個表格 */
+table {
+    width: 60%;
+    margin: 30px auto;
+    background-color: #FFF8E7;
+    border: 3px solid #8B4513;
+    border-collapse: collapse;
+}
+
+/* 表格內的儲存格 */
+td {
+    border: 2px solid #D2691E;
+    padding: 12px;
+    text-align: center !important;     /* 水平（左右）置中 */
+    vertical-align: middle !important; /* 垂直（上下）置中 */
+}
+
+/* 表格標題列 */
+tr:first-child {
+    background-color: #FFD966;
+}
+
+/* 合計列 */
+#total {
+    color: red;
+    font-weight: bold;
+}
+
+/* 表格標題 */
+caption {
+    padding: 15px;
+}
+</style>
+<body>
+<form class='w3-large w3-center'>
+<table class="w3-table w3-striped w3-border" border=1 style="width:60% !important; margin:30px auto;">
+<title>網路商城的訂購表單</title>
+<caption class='w3-xxlarge w3-text-red'><i class="fa fa-shopping-cart" style="margin-right: 8px;"></i>訂購單</caption>
+<tr class="w3-yellow">
+  <td class='w3-center'><i class="fa fa-tag"></i>品名</td><td class='w3-center'><i class="fa fa-picture-o">圖片</td><td class='w3-center'><i class="fa fa-usd">單價</td><td class='w3-center'><i class="fa fa-sort-numeric-asc"></i>數量</td><td class='w3-center'><i class="fa fa-calculator"></i>小計</td>
+</tr>
+<tr>
+  <td class='w3-center'>西瓜</td>
+  <td><img src='pic1.jpg' height=150px width=150px></td>
+  <td><p id='p1'>100</p></td>
+  <td><input id='q1' name='q1' type='number' min="0" max="999" onchange='calc();'></td>
+  <td class='w3-center'><p id='s1'>0</p></td>
+</tr>
+<tr>
+  <td class='w3-center'>蘋果</td>
+  <td><img src='0001.jpg' height=150px width=150px></td>
+  <td><p id='p2'>150</p></td>
+  <td><input id='q2' name='q2' type='number' min="0" max="999" onchange='calc();'></td>
+  <td class='w3-center'><p id='s2'>0</p></td>
+</tr>
+<tr>
+  <td class='w3-center'>香蕉</td>
+  <td><img src='0000.jpg' height=150px width=150px></td>
+  <td><p id='p3'>200</p></td>
+  <td><input id='q3' name='q3' type='number' min="0" max="999" onchange='calc();'></td>
+  <td class='w3-center'><p id='s3'>0</p></td>
+</tr>
+<tr>
+  <td class='w3-center'><i class="fa fa-money"></i>合計</td>
+	<td colspan=3></td>
+	<td class='w3-center'><p id='total'>0</p></td>
+</tr>
+</table>
+<input type='submit' value="存檔送出" class='w3-btn w3-pink w3-round'>
+</form>
+<!-- 頁尾區塊 -->
+<footer class="w3-container w3-brown w3-center w3-padding-16" style="margin-top: 40px;">
+  <p style="margin: 0;">學號:4B455024 ｜ 姓名：蔣承祐</p>
+</footer>
+
+<script>
+function calc()
+	{
+  // 取得單價及數量
+  let price1 = Number(document.getElementById("p1").innerText);
+  let price2 = Number(document.getElementById("p2").innerText);
+  let price3 = Number(document.getElementById("p3").innerText);
+  let quantity1 = Number(document.getElementById("q1").value);
+  let quantity2 = Number(document.getElementById("q2").value);
+  let quantity3 = Number(document.getElementById("q3").value);
+
+  // 計算小計、總計
+  let subtotal1 = price1 * quantity1;
+  let subtotal2 = price2 * quantity2;
+  let subtotal3 = price3 * quantity3;
+  let total     = subtotal1 + subtotal2 + subtotal3;
+  
+  // 顯示小計
+  document.getElementById("s1").innerText = subtotal1;
+  document.getElementById("s2").innerText = subtotal2;
+  document.getElementById("s3").innerText = subtotal3;
+
+  // 顯示總計
+  document.getElementById("total").innerText = total;
+  }    
+</script>
