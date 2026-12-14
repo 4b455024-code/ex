@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>走進南臺車展，探索汽車世界的魅力</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <style>
+    body {
+      font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      line-height: 1.9;
+      background: #f2f2f2;
+      color: #242424;
+    }
+    .hero {
+      background: linear-gradient(120deg, #111, #4b1010);
+      color: white;
+      padding: 58px 20px;
+      text-align: center;
+    }
+    .article { max-width: 1050px; margin: 28px auto; }
+    .article p { text-align: justify; }
+    .section-title {
+      border-left: 7px solid #c62828;
+      padding-left: 14px;
+      margin-top: 38px;
+      color: #252525;
+    }
+    .photo {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 9px;
+    }
+    .photo-card {
+      background: white;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.10);
+    }
+    .float-left {
+      float: left;
+      width: 42%;
+      margin: 8px 22px 14px 0;
+    }
+    .float-right {
+      float: right;
+      width: 42%;
+      margin: 8px 0 14px 22px;
+    }
+    .center-photo {
+      width: 78%;
+      max-width: 650px;
+      margin: 22px auto;
+    }
+    .clearfix::after { content: ""; display: table; clear: both; }
+    .note-one {
+      background: #fff3f3;
+      border-left: 6px solid #c62828;
+      padding: 12px 22px;
+      margin: 25px 0;
+      border-radius: 5px;
+    }
+    .note-two {
+      background: #fff8df;
+      border: 2px dashed #d49a16;
+      padding: 22px 30px;
+      margin: 32px 12px;
+      border-radius: 18px;
+    }
+    .note-three {
+      background: #222;
+      color: white;
+      border: 1px solid #555;
+      padding: 18px 26px;
+      margin: 28px 0;
+      border-radius: 2px 22px 2px 22px;
+    }
+    .overlay-wrap { position: relative; max-width: 760px; margin: 24px auto; }
+    .overlay-text {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,.68);
+      color: white;
+      padding: 13px 18px;
+      text-align: center;
+      border-radius: 0 0 9px 9px;
+    }
+    figcaption { color: #666; font-size: 14px; padding: 7px 4px 2px; }
+    footer { background: #171717; color: #ddd; }
+    @media (max-width: 650px) {
+      .float-left, .float-right { float: none; width: 100%; margin: 14px 0; }
+      .center-photo { width: 100%; }
+      .hero { padding: 38px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="w3-content">
+    <p class="w3-wide" style="letter-spacing:4px;color:#ffb5b5;">SOUTHERN TAIWAN UNIVERSITY AUTO SHOW</p>
+    <h1 class="w3-xxxlarge"><b>走進南臺車展</b></h1>
+    <h3>探索汽車世界的速度與魅力</h3>
+    <p>作者：蔣承祐　｜　日期：2026 年 12 月 5 日</p>
+  </div>
+</header>
+
+<main class="w3-container article w3-white w3-padding-large">
+  <section>
+    <h2 class="section-title">一、參觀車展的開始</h2>
+    <p>12 月 5 日，我來到南臺科技大學參觀汽車大展。還沒正式走進展區，就先看到入口處醒目的活動拱門，以及道路兩旁聚集的人潮。從現場布置可以感受到活動的熱鬧氣氛，許多參觀者一邊欣賞車輛，一邊拿起手機拍照記錄。我平常就對汽車有興趣，因此這次能夠近距離看到不同種類的車款，讓我相當期待。和只在網路上看照片相比，親自站在車子旁邊，更能感受到車輛的大小、外型比例，以及每個細節帶來的視覺效果。</p>
+
+    <figure class="photo-card center-photo">
+      <div class="overlay-wrap" style="margin:0;">
+        <img class="photo" src="img/carshow_gate.webp" alt="南臺科技大學汽車大展入口">
+        <div class="overlay-text"><b>2026 第 37 屆南臺科技大學汽機車大展</b></div>
+      </div>
+      <figcaption>圖一：活動入口與參觀人潮，展現車展當天熱鬧的氣氛。</figcaption>
+    </figure>
+  </section>
+
+  <section class="clearfix">
+    <h2 class="section-title">二、最吸引目光的紅色跑車</h2>
+    <figure class="photo-card float-left">
+      <img class="photo" src="img/red_ferrari.webp" alt="紅色法拉利跑車">
+      <figcaption>圖二：紅色跑車的車頭造型與車身線條。</figcaption>
+    </figure>
+    <p>在展出的車輛之中，紅色跑車是我印象非常深刻的一台。它的車身線條低矮流暢，車頭造型具有強烈的侵略感，紅色烤漆在陽光下也顯得十分醒目。車頭兩側的燈具、引擎蓋上的造型，以及前保險桿的進氣設計，都讓整台車看起來充滿運動氣息。站在車子正前方觀察時，可以清楚看到設計師如何利用不同線條，讓車輛呈現寬扁而有力量的視覺感受。這也讓我發現，跑車不只是追求速度，外觀設計同樣是吸引車迷的重要因素。</p>
+  </section>
+
+  <section class="clearfix">
+    <h2 class="section-title">三、特殊彩繪與改裝風格</h2>
+    <figure class="photo-card float-right">
+      <img class="photo" src="img/colorful_cars.webp" alt="藍粉黃彩繪改裝車與黃色跑車">
+      <figcaption>圖三：具有鮮明彩繪風格的改裝車，以及後方的黃色跑車。</figcaption>
+    </figure>
+    <p>另一個讓我覺得很特別的展示區，是具有鮮明彩繪風格的改裝車。這台車使用藍色、粉紅色與黃色作為主要配色，車身還加入可愛圖案和品牌貼紙，和一般原廠車款的外觀有很大的不同。它不只是交通工具，也像是一件能表現車主個人風格的作品。旁邊還停放著黃色跑車，明亮的車色與流線造型同樣十分吸睛。透過這些展示，我看見汽車改裝可以有很多方向，有些人重視性能，有些人重視外觀，也有人希望透過獨特的設計展現自己的喜好。</p>
+  </section>
+
+  <div class="note-one">
+    <b>我的觀察：</b>同樣是汽車，每一台車卻能透過車色、輪圈、空力套件和車身線條，呈現完全不同的個性。這是親自參觀車展才能仔細感受到的樂趣。
+  </div>
+
+  <section class="clearfix">
+    <h2 class="section-title">四、賽車與性能改裝的魅力</h2>
+    <figure class="photo-card float-left">
+      <img class="photo" src="img/race_car.webp" alt="藍白紅塗裝的GT賽車">
+      <figcaption>圖四：具有大型尾翼與賽車塗裝的 GT 賽車。</figcaption>
+    </figure>
+    <p>現場也有賽車風格濃厚的車輛，車尾的大型尾翼、寬體車身、賽車塗裝和醒目的號碼，都讓它看起來和一般道路用車很不一樣。從照片中可以看到車尾有明顯的空氣力學套件，整體設計給人專業且具有競技感的印象。這類車輛讓我聯想到賽道上的競速畫面，也讓我對性能車的設計產生更多好奇。我了解到，外觀上的改裝不一定只是為了好看，有些設計也和車輛行駛時的穩定性及空氣流動有關。</p>
+  </section>
+
+  <section class="clearfix">
+    <h2 class="section-title">五、不同品牌展現不同特色</h2>
+    <figure class="photo-card float-right">
+      <img class="photo" src="img/bmw_display.webp" alt="黑色 BMW 展示車">
+      <figcaption>圖五：展區中的黑色 BMW，呈現較具力量感的外觀風格。</figcaption>
+    </figure>
+    <p>除了跑車和賽車，展區也能看到不同品牌的車款。例如照片中的黑色 BMW，車頭採用具有辨識度的水箱護罩造型，搭配銳利的燈具與較具肌肉感的車身線條，呈現出沉穩又有力量的風格。不同品牌在設計上都有自己的特色，有些強調豪華質感，有些重視操控與性能，也有些透過特別的外觀吸引年輕族群。實際比較之後，我發現選車不只是看品牌或價格，也可以從外型、用途和個人需求來思考。</p>
+  </section>
+
+  <div class="note-two">
+    <h3 class="w3-margin-top">車展帶給我的收穫</h3>
+    <p>這次參觀讓我不只看到各式各樣的車，也更注意到汽車設計背後的細節。從車身比例、燈具造型到空力套件，每個部分都可能影響一台車給人的感受。</p>
+  </div>
+
+  <section>
+    <h2 class="section-title">六、參觀心得與總結</h2>
+    <p>整體而言，這次南臺車展讓我度過一段充實又有趣的時間。現場有不同風格的車輛，從外型亮眼的跑車、具有個人特色的彩繪改裝車，到充滿競技氣息的賽車，每一種車款都有值得欣賞的地方。我也透過自己拍攝照片，把當天看到的車輛和展場氣氛保存下來。這次經驗讓我了解到，汽車文化不只有速度與馬力，還包含設計、美感、技術，以及車主對車輛的熱情。</p>
+    <p>我認為車展最有價值的地方，是能讓參觀者直接接觸平常不一定有機會近距離欣賞的車款，也能透過不同展示了解汽車產業的多元面貌。參觀結束後，我對汽車外觀設計和改裝文化有了更多認識，也更能理解為什麼許多人願意投入時間研究與收藏汽車。希望未來還有機會參加類似活動，欣賞更多不同種類的車輛，並學習更多汽車相關知識。</p>
+  </section>
+
+  <div class="note-three">
+    <h3 class="w3-margin-top">結語</h3>
+    <p>一場車展不只是車輛的展示，更是汽車設計、技術與熱情的交流。這次的參觀與拍攝，成為我對汽車文化的一次難忘紀錄。</p>
+  </div>
+</main>
+
+<footer class="w3-center w3-padding-32">
+  <p>南臺車展參觀紀錄｜作者：蔣承祐</p>
+  <p class="w3-small">本頁照片由作者於參觀時自行拍攝。</p>
+</footer>
+
+</body>
+</html>
