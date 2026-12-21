@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<title>問題表</title>
+<head>
+<script
+src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js">
+</script>
+<script>
+$(document).ready(function(){
+ $("#flip").click(function(){
+   $("#panel").slideToggle("1000000");
+	});
+});
+$(document).ready(function(){
+ $("#flip2").click(function(){
+   $("#panel2").slideToggle("1000000");
+	});
+});
+$(document).ready(function(){
+ $("#flip3").click(function(){
+   $("#panel3").slideToggle("1000000");
+	});
+});
+</script>
+<style>
+#panel, #flip,#panel2, #flip2,#panel3, #flip3 {
+  padding: 5px;
+  text-align: center;
+  background-color: #e5eecc;
+  border: solid 1px #c3c3c3;
+}
+#panel,#panel2,#panel3 {
+  padding: 50px;
+  display: none;
+}
+
+/* 自訂各題目的字體大小、顏色、位置與背景顏色 */
+#flip {
+  background-color: #d9edf7;
+  color: #1b4f72;
+  font-size: 22px;
+  text-align: center;
+  padding-left: 30px;
+}
+#panel {
+  background-color: #eaf2f8;
+  color: #c0392b;
+  font-size: 26px;
+  text-align: left;
+}
+
+#flip2 {
+  background-color: #fcf3cf;
+  color: #7d6608;
+  font-size: 22px;
+  text-align: center;
+}
+#panel2 {
+  background-color: #fef9e7;
+  color: #b7950b;
+  font-size: 28px;
+  text-align: center;
+}
+#panel2 img {
+  display: block;
+  margin: 15px auto 0 auto;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+}
+
+#flip3 {
+  background-color: #d5f5e3;
+  color: #145a32;
+  font-size: 22px;
+  text-align: center;
+  padding-right: 30px;
+}
+#panel3 {
+  background-color: #e8f8f5;
+  color: #117864;
+  font-size: 26px;
+  text-align: right;
+  padding-right: 30px;
+}
+/* 頁尾樣式（含整體底色與學號/姓名區塊背景色） */
+footer {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #303030;
+  color: #ffffff;
+  text-align: center;
+  font-size: 18px;
+}
+footer span {
+  margin: 0 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="flip"><h1>Q1. 明天天氣如何?</h1></div>
+<div id="panel" class='w3-red w3-text-white'><h2>明天很冷</h2></div>
+
+<div id="flip2"><h1>Q2. 今天中午吃甚麼?</h1></div>
+<div id="panel2">
+  麥當勞
+  <img src="images.jpg">
+</div>
+
+<div id="flip3"><h1>Q3. 教室在幾樓?</h1></div>
+<div id="panel3">8f<p>8樓</p></div>
+
+<footer>
+  <div class="student-info">
+    <span>學號：<strong>4B455024</strong></span>
+    <span>姓名：<strong>蔣承祐</strong></span>
+  </div>
+</footer>
+</body>
+</html>
